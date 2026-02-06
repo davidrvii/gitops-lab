@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: simple-httpd-index
+  namespace: gitops-lab
+data:
+  index.html: |
+    Ini tampilan dari HTTPD dan nama saya David Revivaldy
